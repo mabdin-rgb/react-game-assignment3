@@ -1,0 +1,44 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 20px;
+}
+
+.game-box {
+  margin: 20px auto;
+  border: 3px solid black;
+  position: relative;
+  background: skyblue;
+}
+
+.player {
+  position: absolute;
+  background: red;
+  border-radius: 6px;
+}
+
+.obstacle {
+  position: absolute;
+  background: green;
+}
+
+.score {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 15px 25px;
+  font-size: 20px;
+  border-radius: 6px;
+}
